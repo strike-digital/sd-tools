@@ -10,29 +10,27 @@
 #
 # You should have received a copy of the GNU General Public License
 # along with this program. If not, see <http://www.gnu.org/licenses/>.
+from . import btypes
 
-bl_info = {
-    "name": "SD Tools",
-    "author": "Andrew Stevenson",
-    "description": "",
-    "blender": (4, 1, 0),
-    "version": (0, 0, 1),
-    "location": "",
-    "warning": "",
-    "doc_url": "",
-    "category": "Generic",
-}
+# bl_info = {
+#     "name": "SD Tools",
+#     "author": "Andrew Stevenson",
+#     "description": "",
+#     "blender": (4, 1, 0),
+#     "version": (0, 0, 1),
+#     "location": "",
+#     "warning": "",
+#     "doc_url": "",
+#     "category": "Generic",
+# }
 
 
-from . import auto_load, btypes
-
-btypes.configure(addon_string="sd")
-auto_load.init()
+btypes.configure(addon_string="sd_tools", auto_register=True)
 
 
 def register():
-    auto_load.register()
+    btypes.register()
 
 
 def unregister():
-    auto_load.unregister()
+    btypes.unregister()

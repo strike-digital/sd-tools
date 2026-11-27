@@ -39,5 +39,3 @@ def start():
 
 
 timers.register(start)
-
-# props = register_keymap_item(SD_OT_set_in_out_frame, key="O", keymap_context="Window")
