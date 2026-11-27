@@ -19,9 +19,9 @@ def draw_button(self, context: Context):
     # layout.label(text="hoho", icon="FILE_REFRESH")
 
 
-def register():
-    RENDER_PT_format_presets.prepend(draw_button)
+# def register():
+#     RENDER_PT_format_presets.prepend(draw_button)
 
 
-def unregister():
-    RENDER_PT_format_presets.remove(draw_button)
+# def unregister():
+#     RENDER_PT_format_presets.remove(draw_button)
